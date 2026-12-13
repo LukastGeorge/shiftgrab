@@ -19,7 +19,7 @@ Only the edge publishes ports. `/actuator` and the Keycloak admin console are no
 A VPS with ~4 GB RAM and Ubuntu 24.04. From your laptop, create a key for the deploy user (`ssh-keygen -t ed25519 -f ~/.ssh/shiftgrab_deploy`), then as root on the server:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/main/infra/scripts/provision-vps.sh
+curl -fsSLO https://raw.githubusercontent.com/LukastGeorge/shiftgrab/main/infra/scripts/provision-vps.sh
 less provision-vps.sh          # read it before running it as root
 sh provision-vps.sh "$(cat shiftgrab_deploy.pub)"
 ```

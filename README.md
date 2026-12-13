@@ -2,10 +2,10 @@
 
 > 🇻🇳 [Đọc bản tiếng Việt](README.vi.md)
 
-[![CI - Backend](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/ci-backend.yml/badge.svg?branch=develop)](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/ci-backend.yml)
-[![CI - Frontend](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/ci-frontend.yml/badge.svg?branch=develop)](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/ci-frontend.yml)
-[![E2E](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/e2e.yml/badge.svg)](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/e2e.yml)
-[![Security](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/security.yml/badge.svg?branch=develop)](https://github.com/LukastGeorge/Automated-Shift-Registration-Claiming-System-ShiftGrab-/actions/workflows/security.yml)
+[![CI - Backend](https://github.com/LukastGeorge/shiftgrab/actions/workflows/ci-backend.yml/badge.svg?branch=develop)](https://github.com/LukastGeorge/shiftgrab/actions/workflows/ci-backend.yml)
+[![CI - Frontend](https://github.com/LukastGeorge/shiftgrab/actions/workflows/ci-frontend.yml/badge.svg?branch=develop)](https://github.com/LukastGeorge/shiftgrab/actions/workflows/ci-frontend.yml)
+[![E2E](https://github.com/LukastGeorge/shiftgrab/actions/workflows/e2e.yml/badge.svg)](https://github.com/LukastGeorge/shiftgrab/actions/workflows/e2e.yml)
+[![Security](https://github.com/LukastGeorge/shiftgrab/actions/workflows/security.yml/badge.svg?branch=develop)](https://github.com/LukastGeorge/shiftgrab/actions/workflows/security.yml)
 
 Managers publish work shifts with a limited number of slots; staff **claim them the moment registration opens**, a
 "flash sale" for shifts. The hard part is **correctness under contention**: when hundreds of people press *Claim* in
