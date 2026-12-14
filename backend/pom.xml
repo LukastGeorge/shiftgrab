@@ -25,7 +25,7 @@
         <jacoco.version>0.8.16</jacoco.version>
         <redisson.version>4.8.0</redisson.version>
         <shedlock.version>7.11.0</shedlock.version>
-        <poi.version>6.0.0</poi.version>
+        <poi.version>6.0.1</poi.version>
         <!-- Quality gate (project plan: coverage >= 70%) -->
         <jacoco.line.minimum>0.70</jacoco.line.minimum>
         <jacoco.branch.minimum>0.60</jacoco.branch.minimum>
