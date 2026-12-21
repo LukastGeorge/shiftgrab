@@ -33,7 +33,7 @@ services:
       retries: 10
 
   keycloak:
-    image: quay.io/keycloak/keycloak:26.8.2
+    image: quay.io/keycloak/keycloak:26.8.4
     # start-dev: HTTP, embedded dev database, realm imported from infra/keycloak on every start
     command: ["start-dev", "--import-realm", "--health-enabled=true"]
     environment:
